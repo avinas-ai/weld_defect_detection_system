@@ -1,0 +1,13 @@
+Accuracy: 99.65%
+
+Classification Report:
+                     precision    recall  f1-score   support
+
+              Crack     0.9959    0.9990    0.9975       982
+           Porosity     0.9938    0.9938    0.9938       812
+Lack of Penetration     0.9982    0.9930    0.9956       572
+          No Defect     0.9987    0.9987    0.9987       773
+
+           accuracy                         0.9965      3139
+          macro avg     0.9967    0.9961    0.9964      3139
+       weighted avg     0.9965    0.9965    0.9965      3139

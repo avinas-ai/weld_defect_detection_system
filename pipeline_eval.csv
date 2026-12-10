@@ -1,0 +1,15 @@
+mode,class,precision@0.25,recall@0.25,f1@0.25,mAP50_all,mAP50-95_all
+tiled_full,Crack,0.5083,0.3408,0.4080,0.3379,0.1533
+tiled_full,False Defect,0.4274,0.4922,0.4575,0.3379,0.1533
+tiled_full,Incomplete Penetration,0.0000,0.0000,0.0000,0.3379,0.1533
+tiled_full,Lack of Fusion,0.3846,0.1639,0.2299,0.3379,0.1533
+tiled_full,Porosity,0.6849,0.6929,0.6889,0.3379,0.1533
+tiled_full,Slag Inclusion,0.4697,0.1632,0.2422,0.3379,0.1533
+tiled_full,ALL (micro),0.5907,0.5805,0.5856,0.3379,0.1533
+tiled_roi,Crack,0.4796,0.2626,0.3394,0.2685,0.1226
+tiled_roi,False Defect,0.4483,0.3317,0.3813,0.2685,0.1226
+tiled_roi,Incomplete Penetration,0.0000,0.0000,0.0000,0.2685,0.1226
+tiled_roi,Lack of Fusion,0.2500,0.0656,0.1039,0.2685,0.1226
+tiled_roi,Porosity,0.7439,0.5723,0.6469,0.2685,0.1226
+tiled_roi,Slag Inclusion,0.5227,0.1211,0.1966,0.2685,0.1226
+tiled_roi,ALL (micro),0.6439,0.4563,0.5341,0.2685,0.1226
