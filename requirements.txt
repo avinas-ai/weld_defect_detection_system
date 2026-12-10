@@ -1,0 +1,7 @@
+ultralytics
+opencv-python
+numpy
+Pillow
+torch
+torchvision
+mcp[cli]<2
